@@ -1,9 +1,8 @@
-name: Geeding
-on:push
+name: Greeting
+on: push
 jobs:
   greet:
     runs-on: ubuntu-latest
     steps:
       - name: "greet user"
-        run: echo "Hello World"
-        
+        run: echo "Hello Ram"
